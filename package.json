@@ -1,0 +1,18 @@
+{
+  "name": "webcom-qa",
+  "version": "1.0.0",
+  "description": "Projeto de Teste de Software para Sistemas Web - UNIPÊ - Testes E2E do site automationexercise.com",
+  "author": "Marcos Silva",
+  "license": "ISC",
+  "scripts": {
+    "test": "cypress run",
+    "test:open": "cypress open",
+    "test:chrome": "cypress run --browser chrome",
+    "test:headed": "cypress run --headed",
+    "test:record": "cypress run --record",
+    "test:debug": "cypress open --e2e --browser chrome"
+  },
+  "devDependencies": {
+    "cypress": "^13.6.0"
+  }
+}
